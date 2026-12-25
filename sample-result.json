@@ -1,0 +1,104 @@
+{
+  "allocations": [
+    {
+      "canonical": "192.0.2.0/26",
+      "domain": "blue",
+      "id": "office",
+      "original": "192.0.2.0/26",
+      "total_addresses": "64",
+      "version": 4
+    },
+    {
+      "canonical": "192.0.2.32/27",
+      "domain": "blue",
+      "id": "proposal",
+      "original": "192.0.2.42/27",
+      "total_addresses": "32",
+      "version": 4
+    },
+    {
+      "canonical": "192.0.2.64/26",
+      "domain": "blue",
+      "id": "adjacent",
+      "original": "192.0.2.64/26",
+      "total_addresses": "64",
+      "version": 4
+    },
+    {
+      "canonical": "192.0.2.0/26",
+      "domain": "green",
+      "id": "isolated",
+      "original": "192.0.2.0/26",
+      "total_addresses": "64",
+      "version": 4
+    },
+    {
+      "canonical": "2001:db8::/64",
+      "domain": "blue",
+      "id": "v6a",
+      "original": "2001:db8::/64",
+      "total_addresses": "18446744073709551616",
+      "version": 6
+    },
+    {
+      "canonical": "2001:db8::/64",
+      "domain": "blue",
+      "id": "v6b",
+      "original": "2001:0db8:0000:0000::/64",
+      "total_addresses": "18446744073709551616",
+      "version": 6
+    },
+    {
+      "canonical": "198.51.100.0/31",
+      "domain": "blue",
+      "id": "point-link",
+      "original": "198.51.100.0/31",
+      "total_addresses": "2",
+      "version": 4
+    }
+  ],
+  "findings": [
+    {
+      "id": "proposal",
+      "kind": "HOST_BITS",
+      "rule": "C01",
+      "severity": "REVIEW"
+    },
+    {
+      "ids": [
+        "office",
+        "proposal"
+      ],
+      "kind": "OVERLAP",
+      "rule": "C01",
+      "severity": "CONFLICT"
+    },
+    {
+      "ids": [
+        "isolated",
+        "office"
+      ],
+      "kind": "CROSS_DOMAIN",
+      "rule": "C01",
+      "severity": "REVIEW"
+    },
+    {
+      "ids": [
+        "isolated",
+        "proposal"
+      ],
+      "kind": "CROSS_DOMAIN",
+      "rule": "C01",
+      "severity": "REVIEW"
+    },
+    {
+      "ids": [
+        "v6a",
+        "v6b"
+      ],
+      "kind": "DUPLICATE",
+      "rule": "C01",
+      "severity": "CONFLICT"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "receiptId": "qr_f4e25ef562de4385b6e61ac8",
+  "hit": {
+    "imageId": "skills",
+    "objectId": "sha256-e4f763b2991548b6f1a3b7df0f00e38334949d1e3927422f56aa7b3023d135dc",
+    "kind": "chunk",
+    "excerpt": "source: skills/cidr-change-review/SKILL.md\nlocator: lines 10-12\n\n## CIDR overlap review (rule C01)\nNormalize an explicit IP network to its first address before comparing, but do not silently accept host bits: a CIDR such as 192.0.2.42/26 is non-canonical and should be corrected or confirmed by its owner. Compare IPv4 with IPv4 and IPv6 with IPv6 only. Within a single routing domain, intersecting proposed allocations are a conflict unless an owner establishes separately that the nested prefix is intentional and is a route rather than an allocation. Adjacent prefixes do not overlap. Identical allocations are duplicates. Across routing domains, overlapping ranges are a review note, not proof of a conflict; verify the actual isolation. An equal prefix is a duplicate even if presented using different valid IPv6 spellings. Never infer an owner's permission merely from a routing domain label.",
+    "start": 0,
+    "end": 898,
+    "stateRoot": "sha256-86c5d7264760066a2e5fcfd4f5bb4cedcc098d13abd168cfbe93c2a4564d09e1",
+    "planRoot": "sha256-0161caa838cce860313f87a27613512dc798d3d7ff55393a24a39423e9a3a428",
+    "resultRoot": "sha256-8ea0de0facff0183eaa5400ba1bbb800f2bdec7d1146dee18d3e0fed3e91ea22",
+    "receiptId": "qr_f4e25ef562de4385b6e61ac8",
+    "match": "all"
+  },
+  "verified": true
+}

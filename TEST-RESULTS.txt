@@ -1,0 +1,12 @@
+Local validation completed 25 December 2026.
+Python unit tests: 6 passed, 0 failed.
+Published tool versions: @knolo/cli 6.2.11, @knolo/box 0.1.2, @knolo/mcp 0.2.4.
+Original build: skills-only export successful, zero findings.
+Pinned mount succeeded with box:reader and local policy.
+MCP query "CIDR overlap review" retrieved C01; knolo_get and knolo_verify succeeded.
+Redacted receipt verification: ok=true, integrity=record-and-replay, decision=allow.
+Receipt cite: bundle SHA-256 and image pins emitted.
+Independent fresh build in a second isolated home reproduced the identical byte and stateRoot pins.
+Fresh query generated a distinct genuine receipt; verification and cite succeeded.
+Negative test: flipped one byte of a copied image. Original receipt verification rejected it.
+No publication or account access was performed.

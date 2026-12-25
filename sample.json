@@ -1,0 +1,9 @@
+[
+  {"id":"office","domain":"blue","prefix":"192.0.2.0/26"},
+  {"id":"proposal","domain":"blue","prefix":"192.0.2.42/27"},
+  {"id":"adjacent","domain":"blue","prefix":"192.0.2.64/26"},
+  {"id":"isolated","domain":"green","prefix":"192.0.2.0/26"},
+  {"id":"v6a","domain":"blue","prefix":"2001:db8::/64"},
+  {"id":"v6b","domain":"blue","prefix":"2001:0db8:0000:0000::/64"},
+  {"id":"point-link","domain":"blue","prefix":"198.51.100.0/31"}
+]
